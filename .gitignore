@@ -51,3 +51,6 @@ application-local.properties
 # (specs/ 와 .specify/(헌법·템플릿)는 공유 산출물이므로 commit)
 .claude/
 
+# Tooling Index (codegraph 로컬 코드 인덱스 — 재생성 가능)
+.codegraph/
+
