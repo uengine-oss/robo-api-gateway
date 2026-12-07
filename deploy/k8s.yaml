@@ -15,6 +15,7 @@ spec:
       containers:
         - name: gateway
           image: robo/api-gateway:latest         # 엄브렐러 kustomization 에서 레지스트리 치환
+          securityContext: { allowPrivilegeEscalation: false }
           env:
             - { name: SPRING_PROFILES_ACTIVE, value: docker }   # application-docker.yml(컨테이너명 라우팅)
           ports: [ { containerPort: 9000 } ]
